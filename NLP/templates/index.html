@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt → SQL / Python Converter</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Prompt → SQL / Python Converter</h1>
+      <p class="subtitle">Transform plain English into executable code instantly.</p>
+    </header>
+
+    <!-- Input Section -->
+    <section class="card">
+      <label for="prompt">Enter your prompt</label>
+      <textarea id="prompt" placeholder="e.g. Show me all users above age 25" rows="4"></textarea>
+
+      <div class="controls">
+        <select id="target">
+          <option value="sql">SQL</option>
+          <option value="python">Python</option>
+        </select>
+        <button id="convertBtn">Convert</button>
+      </div>
+
+      <!-- Output Section -->
+      <label for="output">Generated Code</label>
+      <pre id="output" class="output"></pre>
+
+      <div class="actions">
+        <button id="copyBtn">Copy</button>
+        <button id="downloadBtn">Download</button>
+        <button id="clearBtn">Clear</button>
+      </div>
+
+      <div class="note">
+        <strong>Note:</strong> Always review generated code before execution.
+      </div>
+    </section>
+
+    <!-- Loading spinner -->
+    <div id="loader" class="loader hidden"></div>
+
+    <!-- Example prompts -->
+    <section class="examples card">
+      <h3>Example Prompts</h3>
+      <ul>
+        <li>Show me all users older than 30</li>
+        <li>Count the number of products sold last month</li>
+        <li>Read data from a CSV file and show the first 5 rows</li>
+        <li>Connect to MySQL and fetch all customers</li>
+      </ul>
+    </section>
+
+    <footer>
+      <small>Created for NLP Project — Topic: Natural Language to SQL/Python Conversion</small>
+    </footer>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
